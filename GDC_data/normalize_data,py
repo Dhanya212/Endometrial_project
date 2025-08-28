@@ -1,0 +1,29 @@
+import pandas as pd
+import os
+from sklearn.preprocessing import MinMaxScaler
+
+# === Step 1: Load the encoded file ===
+input_file = "E:\ETC_Datasets\GDC_data\imputed_encoded.csv"   # path to your encoded file
+df = pd.read_csv(input_file)
+
+# === Step 2: Define numerical columns to normalize ===
+numerical_cols = [
+    "Mutation Count",
+    "Fraction Genome Altered",
+    "Diagnosis Age",
+    "MSI MANTIS Score",
+    "MSIsensor Score"
+]
+
+# === Step 3: Apply Min-Max Normalization (0–1 scaling) ===
+scaler = MinMaxScaler()
+df[numerical_cols] = scaler.fit_transform(df[numerical_cols])
+
+# === Step 4: Save normalized file into another folder ===
+output_folder = "processed_data"
+os.makedirs(output_folder, exist_ok=True)   # create folder if not exists
+output_file = os.path.join(output_folder, "imputed_normalized.csv")
+
+df.to_csv(output_file, index=False)
+
+print(f"✅ Normalization complete! File saved at: {output_file}")
