@@ -1,0 +1,2 @@
+Cancer Type Detailed,Overall Survival Status,Disease Free Status,Disease-specific Survival status,Mutation Count,Fraction Genome Altered,Diagnosis Age,MSI MANTIS Score,MSIsensor Score,Race Category,Tumor Type,Subtype,Predicted_Subtype
+0,0,1,0,0.0014403051889913,0.1246969537261515,0.559322033898305,0.0331491712707182,0.0034627751669552,4,0,1,1

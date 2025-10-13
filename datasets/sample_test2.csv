@@ -1,0 +1,2 @@
+Patient ID,Sample ID,Cancer Type Detailed,Overall Survival Status,Disease Free Status,Disease-specific Survival status,Mutation Count,Fraction Genome Altered,Diagnosis Age,MSI MANTIS Score,MSIsensor Score,Race Category,Subtype,
+TCGA-A5-A1OF,TCGA-A5-A1OF-01,Uterine Mixed Endometrial Carcinoma,0:LIVING,0:DiseaseFree,0:ALIVE OR DEAD TUMOR FREE,10487,0.0009,47,0.4126,1.9,White,UCEC_POLE

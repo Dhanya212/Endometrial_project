@@ -1,0 +1,4 @@
+Patient ID,Sample ID,Cancer Type Detailed,Overall Survival Status,Disease Free Status,Disease-specific Survival status,Mutation Count,Fraction Genome Altered,Diagnosis Age,MSI MANTIS Score,MSIsensor Score,Race Category,Subtype,Predicted_Subtype
+TCGA-2E-A9G8,TCGA-2E-A9G8-01,Uterine Endometrioid Carcinoma,0:LIVING,0:DiseaseFree,0:ALIVE OR DEAD TUMOR FREE,65,0.3311,59,0.3234,0.85,Black or African American,UCEC_CN_HIGH,Endometrioid Endometrial Adenocarcinoma
+TCGA-A5-A1OG,TCGA-A5-A1OG-01,Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma,1:DECEASED,1:Recurred/Progressed,1:DEAD WITH TUMOR,37,0.3103,65,0.329,0.24,Asian,UCEC_CN_HIGH,Serous Endometrial Adenocarcinoma
+TCGA-D1-A0ZZ,TCGA-D1-A0ZZ-01,Uterine Mixed Endometrial Carcinoma,0:LIVING,0:DiseaseFree,0:ALIVE OR DEAD TUMOR FREE,63,0.5039,80,0.3019,1.48,White,UCEC_CN_HIGH,Mixed Serous and Endometrioid Carcinoma
